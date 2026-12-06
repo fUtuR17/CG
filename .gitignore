@@ -1,0 +1,8 @@
+build-*/
+build/
+.vs/
+.vscode/
+shaders/*.spv
+imgui.ini
+*.log
+backups/

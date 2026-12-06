@@ -1,0 +1,3 @@
+Minecraft Java Edition 1.21.4 block textures: moss_block.png, stone.png, oak_planks.png.
+Source: https://github.com/InventivetalentDev/minecraft-assets/tree/1.21.4/assets/minecraft/textures/block
+Minecraft assets belong to Mojang/Microsoft.
